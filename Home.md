@@ -5,7 +5,12 @@ Wouldn't it be great to experience your music in a completely different way? Vis
 * Users will have the ability to select a demo mp3 file.
 * Users will have the ability to select any mp3 file from their machine.
 * Users will have visuals generated based on the mp3 file they have chosen.
-## Wireframes 
-## Architecture and Technology 
+## Wireframes
+![Wireframe](https://i.imgur.com/lEtD7TA.png)
+## Architecture and Technology
+* I will be using THREE.js a js library and api in order to create and display 3d graphics using WebGL
 ## Implementation Timeline 
+* Research and Getting environment set up, creating Three.js scene (8/17/2020)
+* Start showing some fractals and graphics in the scene (8/18/2020)
+* Start Implementing Audio into scene. (8/19/2020)
 
